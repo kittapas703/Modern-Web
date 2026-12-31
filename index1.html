@@ -2,35 +2,69 @@
 <html lang="th">
 <head>
   <meta charset="UTF-8">
-  <title>ใบงานที่ 2 - HTML Basic</title>
+  <title>แนะนำตนเอง - นายกฤตภาส เสาร์ฝั้น</title>
 </head>
 <body>
-  <h1>HTML Basic (ส่วนที่ 3)</h1>
-  <p>หน้านี้ฝึกใช้หัวข้อ ย่อหน้า การจัดรูปแบบข้อความ ลิงก์ และรายการคำอธิบาย</p>
-  <hr>
+  <!-- คอมเมนต์จุดที่ 1: ส่วนหัวของเว็บไซต์และเมนูนำทาง -->
+  <header>
+    <h1>นายกฤตภาส เสาร์ฝั้น</h1>
+    <p>รหัสนักศึกษา: 69543210045-8</p>
+    <a href="https://www.facebook.com/kittapas.saorfun" target="_blank" rel="noopener noreferrer">Facebook</a> |
+    <img src="images/me.jpg" alt="รูปภาพแนะนำตนเองของนายกฤตภาส เสาร์ฝั้น" width="200">
+    <nav>
+      <a href="index.html">กลับหน้าหลัก</a> |
+      <a href="https://github.com/kittapas703" target="_blank" rel="noopener noreferrer">GitHub</a> |
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </nav>
+  </header>
 
-  <h2>การจัดรูปแบบข้อความ</h2>
-  <p>
-    ข้อความ<strong>ตัวหนาสำคัญ</strong>, <em>ตัวเอียงเน้น</em>,
-    <mark>ไฮไลต์ข้อความ</mark>, <small>ตัวอักษรขนาดเล็ก</small>
-    และขึ้นบรรทัดใหม่ด้วย<br>แท็ก br
-  </p>
+  <main>
+    <!-- ส่วนที่ 1: แนะนำตัวและความสนใจ -->
+    <section>
+      <h2>เกี่ยวกับฉัน</h2>
+      <p>นักศึกษาที่กำลังศึกษาและฝึกปฏิบัติการพัฒนาเว็บไซต์ด้วย HTML รวมถึงการใช้งาน Git และ GitHub</p>
 
-  <h2>ลิงก์ภายในและภายนอก</h2>
-  <ul>
-    <li><a href="index.html">ลิงก์ภายใน: ไปหน้า index.html</a></li>
-    <li><a href="mycat.html">ลิงก์ภายใน: ไปหน้า mycat.html</a></li>
-    <li><a href="https://developer.mozilla.org/th/docs/Web/HTML" target="_blank" rel="noopener noreferrer">ลิงก์ภายนอก: MDN HTML</a></li>
-  </ul>
-  
-  <h2>รายการคำอธิบาย (Description List)</h2>
-  <dl>
-    <dt>HTML</dt>
-    <dd>ภาษามาร์กอัปสำหรับกำหนดโครงสร้างหน้าเว็บ</dd>
-    <dt>Git</dt>
-    <dd>ระบบควบคุมเวอร์ชันสำหรับบันทึกประวัติการแก้ไขโค้ด</dd>
-    <dt>GitHub</dt>
-    <dd>แพลตฟอร์มเก็บคลังโค้ด (Repository) ออนไลน์</dd>
-  </dl>
+      <h2>ความสนใจและทักษะ</h2>
+      <p>สนใจการเขียนโปรแกรม การพัฒนาเว็บไซต์ และการทำงานร่วมกันผ่านระบบควบคุมเวอร์ชัน</p>
+      <ul>
+        <li>HTML5 &amp; Semantic Structure</li>
+        <li>Git &amp; GitHub Pages</li>
+        <li>Java &amp; การเขียนโปรแกรมพื้นฐาน</li>
+      </ul>
+    </section>
+
+    <!-- ส่วนที่ 2: ตารางที่ใช้ colspan และ rowspan -->
+    <section>
+      <h2>ตารางกิจกรรมการเรียนรู้</h2>
+      <table border="1" cellpadding="6">
+        <tr>
+          <th colspan="2">สรุปงานหน่วยที่ 1 (Modern Web)</th>
+        </tr>
+        <tr>
+          <td rowspan="2">งานที่ทำ</td>
+          <td>ใบงานที่ 2: index1.html</td>
+        </tr>
+        <tr>
+          <td>ใบงานที่ 3: mycat.html, about.html, hobby.html</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- ส่วนที่ 3: ฟอร์มติดต่อ (3 ช่องขึ้นไป) -->
+    <section>
+      <h2>ติดต่อฉัน</h2>
+      <form action="#" method="post">
+        <label>ชื่อ: <input type="text" name="name" required></label><br><br>
+        <label>อีเมล: <input type="email" name="email" required></label><br><br>
+        <label>ข้อความ:<br><textarea name="message" rows="4" cols="30" required></textarea></label><br><br>
+        <button type="submit">ส่งข้อมูล</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- คอมเมนต์จุดที่ 2: ส่วนท้ายของเว็บไซต์ -->
+  <footer>
+    <p>© 2027 นายกฤตภาส เสาร์ฝั้น (69543210045-8)</p>
+  </footer>
 </body>
 </html>
